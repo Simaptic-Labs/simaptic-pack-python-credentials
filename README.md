@@ -1,4 +1,4 @@
-# empire-pack-python-credentials
+# simaptic-pack-python-credentials
 
 Python credential modules
 
